@@ -1,13 +1,14 @@
 
 # Hola, soy Emmanuel Blandón
 
-**Estudiante de Desarrollo de Software | Backend**
 
 ## Sobre mí
 
-Soy estudiante de Desarrollo de Software del SENA, con especial interés en el desarrollo backend, las bases de datos y la resolución de problemas.
+Soy estudiante de Desarrollo de Software, con especial interés en el desarrollo backend, las bases de datos y la resolución de problemas.
 
-Mi objetivo es crecer como desarrollador de software, construir soluciones útiles y adquirir conocimientos sólidos que me permitan desarrollar aplicaciones eficientes, seguras y mantenibles.
+También me interesa el desarrollo de soluciones con inteligencia artificial y el análisis de datos, especialmente su aplicación en la automatización de procesos y la resolución de problemas reales.
+
+Busco crecer como desarrollador de software, adquirir conocimientos sólidos y construir aplicaciones eficientes, seguras y mantenibles.
 
 ## Tecnologías y herramientas
 
