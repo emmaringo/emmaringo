@@ -1,16 +1,27 @@
-## Holis
 
-<!--
-**EmmaMochi/emmamochi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Emmanuel Blandón
 
-Here are some ideas to get you started:
+**Estudiante de Desarrollo de Software | Backend**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí
+
+Soy estudiante de Desarrollo de Software del SENA, con especial interés en el desarrollo backend, las bases de datos y la resolución de problemas.
+
+Mi objetivo es crecer como desarrollador de software, construir soluciones útiles y adquirir conocimientos sólidos que me permitan desarrollar aplicaciones eficientes, seguras y mantenibles.
+
+## Tecnologías y herramientas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,git,github,linux" alt="Python, JavaScript, Git, GitHub y Linux" />
+</p>
+
+## Actualmente aprendiendo
+
+- JavaScript y TypeScript.
+- Node.js y Express.
+- SQL y PostgreSQL.
+- React.
+
+---
+
+Medellín, Colombia
