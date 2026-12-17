@@ -1,7 +1,5 @@
 
-# Hola, soy Emmanuel Blandón
-
-
+# Hola
 ## Sobre mí
 
 Soy estudiante de Desarrollo de Software, con especial interés en el desarrollo backend, las bases de datos y la resolución de problemas.
